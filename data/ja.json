@@ -2,37 +2,14 @@
   "meta": {
     "langAttr": "ja",
     "pageTitle": "佐々木駿 — 研究履歴書",
-    "tagline": "慶應義塾大学SFC研究所 所員 / LLM推論基盤研究",
+    "tagline": "慶應義塾大学大学院 政策・メディア研究科 修士課程 / LLMの軽量化・Physical AI",
     "role": "Research CV",
-    "footerNote": "更新: 2025年10月"
-  },
-  "upcoming": {
-    "title": "Upcoming Event",
-    "items": [
-      {
-        "period": "2025年12月1日–2日",
-        "name": "ComSys 2025",
-        "role": "Poster",
-        "location": "名古屋"
-      },
-      {
-        "period": "2026年1月22日–27日",
-        "name": "AAAI 2026",
-        "role": "Participant",
-        "location": "シンガポール"
-      },
-      {
-        "period": "2026年3月9日–13日",
-        "name": "NLP 2026",
-        "role": "未定",
-        "location": "宇都宮"
-      }
-    ]
+    "footerNote": "更新: 2026年12月"
   },
   "about": {
     "title": "自己紹介",
     "body": [
-      "慶應義塾大学SFC研究所で大規模言語モデル (LLM) の効率的で高性能な推論基盤を研究しています。LLM の理論から HPC 的な側面まで、アルゴリズムと実装の両輪でアプローチしています。",
+      "慶應義塾大学大学院 政策・メディア研究科の修士課程に在籍しています。大規模言語モデル (LLM) の軽量化（蒸留・枝刈り・量子化）と Physical AI に取り組んでいます。",
       "趣味はサッカーと音楽 (ギター / ピアノ / ベース / ドラム)、それから猫と過ごすことです。",
       "RA、インターン、共同研究などのご相談を歓迎しています。"
     ]
@@ -42,16 +19,20 @@
     "items": [
       {
         "fragments": [
-          { "text": "Hybrid Linear Attention (WIP: under " },
+          { "text": "LLMの軽量化（蒸留・枝刈り・量子化） (WIP: under " },
           { "type": "link", "label": "小田悠介", "url": "https://www.predicate.jp" },
           { "text": " @ " },
-          { "type": "link", "label": "LLM-jp", "url": "https://llm-jp.nii.ac.jp" },
+          { "type": "link", "label": "NII 大規模言語モデル研究開発センター", "url": "https://llmc.nii.ac.jp/llm-jp/" },
           { "text": ")" }
         ]
       },
-      "KV Cache Scheduling",
-      "Geometry of Embedding Space",
-      "Distributed Inference (WIP: under 川島英之)"
+      {
+        "fragments": [
+          { "text": "Physical AI (intern @ " },
+          { "type": "link", "label": "Acompany", "url": "https://www.acompany.tech/" },
+          { "text": ")" }
+        ]
+      }
     ]
   },
   "education": {
@@ -73,6 +54,11 @@
           "研究室: 村井研究室 (2020-2021) → 金沢研究室 (2022-2023) → 川島研究室 (2024-2025)",
           "卒業論文: 『大規模言語モデルにおける適応的モデル選択による効率的推論システムの研究』 (優秀卒業プロジェクト受賞)"
         ]
+      },
+      {
+        "title": "慶應義塾大学大学院 政策・メディア研究科",
+        "role": "修士課程",
+        "period": "2026年4月 – 現在"
       }
     ]
   },
@@ -102,12 +88,43 @@
         "details": [
           "PyTorch と OSS (MMDetection / Detectron 等) を活用したスポーツデータ分析ワークフロー整備"
         ]
+      },
+      {
+        "title": "国立情報学研究所 (NII) 大規模言語モデル研究開発センター",
+        "url": "https://llmc.nii.ac.jp/llm-jp/",
+        "role": "LLMの軽量化",
+        "period": "2026年5月 – 現在"
+      },
+      {
+        "title": "株式会社 Acompany",
+        "url": "https://www.acompany.tech/",
+        "role": "インターン — Physical AI",
+        "period": "2026年8月 – 現在"
       }
     ]
   },
   "publications": {
     "title": "発表・業績",
     "years": [
+      {
+        "year": "2026",
+        "items": [
+          {
+            "title": "Ayame: Fast Logging for Serial Safety Net",
+            "authors": "Shun Sasaki, Takayuki Tanabe, Hideyuki Kawashima",
+            "venue": "CANDAR 2026 CSA",
+            "award": "Best Paper Award"
+          },
+          {
+            "title": "Ayame: SSNのためのロギング高速化",
+            "authors": "佐々木駿, 田辺敬之, 川島英之",
+            "venue": "SWoPP 2026 (Poster)",
+            "links": [
+              { "label": "Poster", "url": "https://drive.google.com/file/d/1iWsDhduQ1G5xg6sOlVxoquyKR7Rw8iM1/view?usp=drive_link" }
+            ]
+          }
+        ]
+      },
       {
         "year": "2025",
         "items": [

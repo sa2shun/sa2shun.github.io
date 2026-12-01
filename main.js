@@ -97,7 +97,6 @@
 
     render(data) {
       this.updateMeta(data.meta);
-      this.renderUpcoming(data.upcoming);
       this.renderAbout(data.about);
       this.renderListSection('interests', data.interests);
       this.renderEntries('education', data.education);
@@ -189,43 +188,6 @@
       container.appendChild(list);
     }
 
-    renderUpcoming(section = {}) {
-      this.updateSectionTitle('upcoming', section.title);
-      const container = this.getSectionBody('upcoming');
-      if (!container) return;
-      container.innerHTML = '';
-      const items = Array.isArray(section.items) ? section.items : [];
-      if (items.length === 0) {
-        container.textContent = '-';
-        return;
-      }
-      const list = document.createElement('ul');
-      list.className = 'upcoming-list';
-      items.forEach((item) => {
-        const li = document.createElement('li');
-        li.className = 'upcoming-item';
-
-        const primary = [item.period, item.name].filter(Boolean).join(' / ');
-        if (primary) {
-          const line = document.createElement('div');
-          line.className = 'upcoming-line';
-          line.textContent = primary;
-          li.appendChild(line);
-        }
-
-        const secondary = [item.role, item.location].filter(Boolean).join(' · ');
-        if (secondary) {
-          const meta = document.createElement('div');
-          meta.className = 'upcoming-meta';
-          meta.textContent = secondary;
-          li.appendChild(meta);
-        }
-
-        list.appendChild(li);
-      });
-      container.appendChild(list);
-    }
-
     renderEntries(sectionKey, section = {}) {
       this.updateSectionTitle(sectionKey, section.title);
       const container = this.getSectionBody(sectionKey);
@@ -246,7 +208,16 @@
         if (item.title) {
           const title = document.createElement('div');
           title.className = 'entry-title';
-          title.textContent = item.title;
+          if (item.url) {
+            const link = document.createElement('a');
+            link.href = item.url;
+            link.target = '_blank';
+            link.rel = 'noreferrer noopener';
+            link.textContent = item.title;
+            title.appendChild(link);
+          } else {
+            title.textContent = item.title;
+          }
           header.appendChild(title);
         }
 
@@ -319,6 +290,12 @@
             const venue = document.createElement('div');
             venue.textContent = item.venue;
             li.appendChild(venue);
+          }
+          if (item.award) {
+            const award = document.createElement('strong');
+            award.className = 'publication-award';
+            award.textContent = item.award;
+            li.appendChild(award);
           }
           if (Array.isArray(item.links) && item.links.length > 0) {
             const linksWrapper = document.createElement('div');

@@ -2,37 +2,14 @@
   "meta": {
     "langAttr": "en",
     "pageTitle": "Shun Sasaki — Curriculum Vitae",
-    "tagline": "Research Associate, Keio SFC / LLM inference systems",
+    "tagline": "Master’s Student, Keio University / LLM compression & Physical AI",
     "role": "Research CV",
-    "footerNote": "Updated: Oct 2025"
-  },
-  "upcoming": {
-    "title": "Upcoming Event",
-    "items": [
-      {
-        "period": "Dec 1–2, 2025",
-        "name": "ComSys 2025",
-        "role": "Poster",
-        "location": "Nagoya"
-      },
-      {
-        "period": "Jan 22–27, 2026",
-        "name": "AAAI 2026",
-        "role": "Participant",
-        "location": "Singapore"
-      },
-      {
-        "period": "Mar 9–13, 2026",
-        "name": "NLP 2026",
-        "role": "TBD",
-        "location": "Utsunomiya"
-      }
-    ]
+    "footerNote": "Updated: Dec 2026"
   },
   "about": {
     "title": "About Me",
     "body": [
-      "At the Keio University SFC Research Institute I build efficient, high-performance inference stacks for large language models, spanning theoretical work through HPC-oriented systems design.",
+      "I am a master’s student at Keio University’s Graduate School of Media and Governance. My research focuses on large language model (LLM) compression through distillation, pruning, and quantization, as well as Physical AI.",
       "I unwind with soccer, music (guitar / piano / bass / drums), and time with cats.",
       "Open to RA roles, internships, and collaborative research proposals."
     ]
@@ -42,16 +19,20 @@
     "items": [
       {
         "fragments": [
-          { "text": "Hybrid linear attention (WIP: with " },
+          { "text": "LLM compression (distillation, pruning, quantization) (WIP: under " },
           { "type": "link", "label": "Yusuke Oda", "url": "https://www.predicate.jp" },
           { "text": " @ " },
-          { "type": "link", "label": "LLM-jp", "url": "https://llm-jp.nii.ac.jp" },
+          { "type": "link", "label": "Research and Development Center for Large Language Models, NII", "url": "https://llmc.nii.ac.jp/llm-jp/" },
           { "text": ")" }
         ]
       },
-      "KV cache scheduling",
-      "Geometry of embedding spaces",
-      "Distributed inference pipelines (WIP: with Hideyuki Kawashima)"
+      {
+        "fragments": [
+          { "text": "Physical AI (intern @ " },
+          { "type": "link", "label": "Acompany", "url": "https://www.acompany.tech/" },
+          { "text": ")" }
+        ]
+      }
     ]
   },
   "education": {
@@ -73,6 +54,11 @@
           "Labs: Murai Lab (2020-2021) → Kanazawa Lab (2022-2023) → Kawashima Lab (2024-2025)",
           "Thesis: 'Efficient Inference Systems via Adaptive Model Selection for Large Language Models' (Outstanding Graduation Project)"
         ]
+      },
+      {
+        "title": "Keio University, Graduate School of Media and Governance",
+        "role": "Master’s Program",
+        "period": "Apr 2026 – Present"
       }
     ]
   },
@@ -102,12 +88,43 @@
         "details": [
           "Developed PyTorch + OSS (MMDetection / Detectron) workflows for sports data analytics"
         ]
+      },
+      {
+        "title": "Research and Development Center for Large Language Models, National Institute of Informatics (NII)",
+        "url": "https://llmc.nii.ac.jp/llm-jp/",
+        "role": "LLM compression",
+        "period": "May 2026 – Present"
+      },
+      {
+        "title": "Acompany",
+        "url": "https://www.acompany.tech/",
+        "role": "Intern — Physical AI",
+        "period": "Aug 2026 – Present"
       }
     ]
   },
   "publications": {
     "title": "Publications",
     "years": [
+      {
+        "year": "2026",
+        "items": [
+          {
+            "title": "Ayame: Fast Logging for Serial Safety Net",
+            "authors": "Shun Sasaki, Takayuki Tanabe, Hideyuki Kawashima",
+            "venue": "CANDAR 2026 CSA",
+            "award": "Best Paper Award"
+          },
+          {
+            "title": "Ayame: Fast Logging for SSN",
+            "authors": "Shun Sasaki, Takayuki Tanabe, Hideyuki Kawashima",
+            "venue": "SWoPP 2026 (Poster)",
+            "links": [
+              { "label": "Poster", "url": "https://drive.google.com/file/d/1iWsDhduQ1G5xg6sOlVxoquyKR7Rw8iM1/view?usp=drive_link" }
+            ]
+          }
+        ]
+      },
       {
         "year": "2025",
         "items": [
